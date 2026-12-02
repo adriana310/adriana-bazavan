@@ -1,6 +1,6 @@
 // Texte de lucru; versiunea finală o scrie Adriana.
 import type { Metadata } from "next";
-import { AntetPagina, Bloc, CarduriSubpagini, DeCompletat, ScrietiMi } from "@/components/pagina";
+import { AntetPagina, Bloc, CarduriSubpagini, DeCompletat, FotoAntet, ScrietiMi } from "@/components/pagina";
 import { DateStructurate } from "@/components/DateStructurate";
 import { InsignaPictograma, Pictograma, type NumePictograma } from "@/components/Pictograma";
 import { intrebariFrecvente, serviciu } from "@/lib/schema";
@@ -120,6 +120,7 @@ export default function CumLucrez() {
             fiecare om pentru obiectivul lui, pas cu pas.
           </p>
         }
+        dreapta={<FotoAntet nume="laBirou" lata />}
         cale="/cum-lucrez"
         numeFirimitura="Cum lucrez"
       />

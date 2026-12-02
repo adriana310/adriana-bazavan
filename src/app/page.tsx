@@ -120,7 +120,7 @@ export default function Acasa() {
                     alt={fotografii.intampinare.alt}
                     fill
                     priority
-                    sizes="(min-width: 1024px) 220px, 40vw"
+                    sizes="(min-width: 640px) 280px, 56vw"
                     className="object-cover"
                     style={{ objectPosition: fotografii.intampinare.focus ?? "50% 30%" }}
                   />
@@ -324,7 +324,7 @@ export default function Acasa() {
       <section aria-labelledby="despre">
         <Container className="grid items-center gap-10 py-16 sm:py-20 md:grid-cols-[0.8fr_1.2fr] lg:gap-16">
           <Fotografie
-            foto={fotografii.portret}
+            foto={fotografii.acasaDespre}
             locText="Aici vine un portret de la ședința foto."
             className="aspect-square w-full"
           />
@@ -341,8 +341,8 @@ export default function Acasa() {
               <Image
                 src="/brand/crez-verde.svg"
                 alt="Everything is possible with the proper amount of training."
-                width={3640}
-                height={1800}
+                width={4954}
+                height={2405}
                 unoptimized
                 className="h-auto w-full"
               />
@@ -352,8 +352,8 @@ export default function Acasa() {
               <Image
                 src="/brand/semnatura-verde.svg"
                 alt="Adriana Băzăvan"
-                width={5600}
-                height={932}
+                width={5815}
+                height={726}
                 unoptimized
                 className="h-auto w-56"
               />

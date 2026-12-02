@@ -161,7 +161,7 @@ export function CaleidoscopViu({ centru, className = "" }: { centru?: ReactNode;
         <circle r="95" fill="none" stroke="#F0B429" strokeWidth="0.8" strokeDasharray="1.5 3" />
       </svg>
       {centru && (
-        <div className="absolute left-1/2 top-1/2 aspect-square w-[42%] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full border-[6px] border-white bg-white shadow-[0_12px_30px_-10px_rgba(11,47,36,0.45)]">
+        <div className="absolute left-1/2 top-1/2 aspect-square w-[56%] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full border-[6px] border-white bg-white shadow-[0_12px_30px_-10px_rgba(11,47,36,0.45)]">
           {centru}
         </div>
       )}

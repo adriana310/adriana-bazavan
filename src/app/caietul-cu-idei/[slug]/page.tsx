@@ -76,8 +76,8 @@ export default async function Articol({ params }: PageProps<"/caietul-cu-idei/[s
             <Image
               src="/brand/semnatura-verde.svg"
               alt="Adriana Băzăvan"
-              width={5600}
-              height={932}
+              width={5815}
+              height={726}
               unoptimized
               className="h-auto w-48"
             />

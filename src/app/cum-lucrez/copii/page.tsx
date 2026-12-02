@@ -1,6 +1,6 @@
 // Texte de lucru; versiunea finală o scrie Adriana.
 import type { Metadata } from "next";
-import { AntetPagina, Bloc, DeCompletat, ScrietiMi } from "@/components/pagina";
+import { AntetPagina, Bloc, DeCompletat, FotoAntet, ScrietiMi } from "@/components/pagina";
 import { DateStructurate } from "@/components/DateStructurate";
 import { InsignaPictograma, type NumePictograma } from "@/components/Pictograma";
 import { serviciu } from "@/lib/schema";
@@ -57,6 +57,7 @@ export default function PentruCopii() {
             în scris ce am lucrat și ce urmează.
           </p>
         }
+        dreapta={<FotoAntet nume="copii" lata />}
         cale="/cum-lucrez/copii"
         numeFirimitura="Pentru copii"
       />

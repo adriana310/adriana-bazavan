@@ -1,16 +1,36 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Pictograma } from "@/components/Pictograma";
-import { Buton, Container, Supratitlu } from "@/components/ui";
+import { Buton, Container, Fotografie, Supratitlu } from "@/components/ui";
 import { PictogramaWhatsApp } from "@/components/PictogramaWhatsApp";
 import { DateStructurate } from "@/components/DateStructurate";
 import { Distribuie } from "@/components/Distribuie";
 import { SimbolDecor } from "@/components/Simbol";
 import { Sclipiri, Stelute } from "@/components/Stelute";
+import { fotografii, type NumeFotografie } from "@/lib/fotografii";
 import { firimituri as schemaFirimituri } from "@/lib/schema";
 import { site } from "@/lib/site";
 
 type Firimitura = { titlu: string; href: string };
+
+/**
+ * Fotografia din antetul unei pagini, cu caleidoscopul care se rotește în spatele ei.
+ * Pe telefon e lată și discretă; pe calculator, pe verticală (sau lată, cu `lata`).
+ */
+export function FotoAntet({ nume, lata = false }: { nume: NumeFotografie; lata?: boolean }) {
+  return (
+    <div className="relative">
+      <SimbolDecor className="absolute -right-12 -top-12 w-40 opacity-60 sm:w-48 lg:-right-16 lg:-top-16 lg:w-56" />
+      <Fotografie
+        foto={fotografii[nume]}
+        locText="Aici vine o fotografie de la ședința foto."
+        prioritar
+        sizes="(min-width: 1024px) 440px, 100vw"
+        className={`aspect-[4/3] w-full ${lata ? "" : "lg:aspect-[4/5]"}`}
+      />
+    </div>
+  );
+}
 
 /**
  * Începutul fiecărei pagini interioare: firimituri, supratitlu, titlu, introducere.

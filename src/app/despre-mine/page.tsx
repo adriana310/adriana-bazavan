@@ -1,11 +1,9 @@
 // Texte de lucru; poveștile le scrie Adriana, aici e doar ordinea lor.
 import type { Metadata } from "next";
 import Image from "next/image";
-import { AntetPagina, Bloc, DeCompletat, ScrietiMi } from "@/components/pagina";
+import { AntetPagina, Bloc, DeCompletat, FotoAntet, ScrietiMi } from "@/components/pagina";
 import { CaleidoscopExplicat } from "@/components/CaleidoscopExplicat";
 import { InsignaPictograma, type NumePictograma } from "@/components/Pictograma";
-import { Fotografie } from "@/components/ui";
-import { fotografii } from "@/lib/fotografii";
 
 export const metadata: Metadata = {
   title: "Despre mine",
@@ -45,14 +43,7 @@ export default function DespreMine() {
             al literaturii și într-o corporație. Engleza a fost firul roșu prin toate.
           </p>
         }
-        dreapta={
-          <Fotografie
-            foto={fotografii.portret}
-            locText="Aici vine portretul de la ședința foto."
-            prioritar
-            className="aspect-[4/5] w-full"
-          />
-        }
+        dreapta={<FotoAntet nume="portret" />}
         cale="/despre-mine"
         numeFirimitura="Despre mine"
       />
@@ -83,25 +74,22 @@ export default function DespreMine() {
       </Bloc>
 
       <Bloc supratitlu="Crezul meu">
-        <figure className="apare mx-auto max-w-2xl text-center">
+        <figure className="apare mx-auto mt-8 max-w-2xl text-center">
           <Image
             src="/brand/crez-verde.svg"
             alt="Everything is possible with the proper amount of training."
-            width={3640}
-            height={1800}
+            width={4954}
+            height={2405}
             unoptimized
             className="mx-auto h-auto w-full"
           />
           <figcaption className="mt-6 text-verde-negru/75">Vine din copilărie, din tenisul de performanță.</figcaption>
         </figure>
-        <div className="mx-auto mt-10 max-w-2xl">
-          <DeCompletat>varianta finală a crezului și a semnăturii, scrise de mână.</DeCompletat>
-        </div>
         <Image
           src="/brand/semnatura-verde.svg"
           alt="Adriana Băzăvan"
-          width={5600}
-          height={932}
+          width={5815}
+          height={726}
           unoptimized
           className="mx-auto mt-10 h-auto w-64"
         />

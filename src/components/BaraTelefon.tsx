@@ -13,7 +13,7 @@ export function BaraTelefon() {
       aria-label="Contact rapid"
       className="fixed inset-x-0 bottom-0 z-40 border-t border-linie bg-white/95 px-3 pb-[max(0.6rem,env(safe-area-inset-bottom))] pt-2.5 backdrop-blur lg:hidden"
     >
-      <ul className="mx-auto grid max-w-md grid-cols-[1.4fr_1fr_1fr] gap-2">
+      <ul className="mx-auto grid max-w-md grid-cols-[1.25fr_1fr_1.1fr] gap-1.5 text-[0.95rem]">
         <li>
           <a
             href={site.whatsapp}

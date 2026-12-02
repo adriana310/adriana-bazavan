@@ -1,6 +1,6 @@
 // Texte de lucru; versiunea finală o scrie Adriana.
 import type { Metadata } from "next";
-import { AntetPagina, Bloc, CarduriSubpagini, DeCompletat } from "@/components/pagina";
+import { AntetPagina, Bloc, CarduriSubpagini, DeCompletat, FotoAntet } from "@/components/pagina";
 import { CardResursa } from "@/components/CardResursa";
 import { FormularNewsletter } from "@/components/FormularNewsletter";
 import { resurse } from "@/lib/biblioteca";
@@ -27,6 +27,7 @@ export default function Biblioteca() {
             Le puteți asculta și descărca gratuit.
           </p>
         }
+        dreapta={<FotoAntet nume="biblioteca" />}
         cale="/biblioteca"
         numeFirimitura="Bibliotecă"
       />

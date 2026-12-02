@@ -35,6 +35,7 @@ export function grafBaza() {
       name: site.nume,
       jobTitle: site.rol,
       url: `${site.url}/despre-mine`,
+      image: `${site.url}/foto/adriana-bazavan-portret.jpg`,
       knowsLanguage: ["ro", "en"],
       worksFor: { "@id": id("afacere") },
     },

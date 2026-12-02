@@ -1,6 +1,6 @@
 // Texte de lucru; versiunea finală o scrie Adriana. Pe pagina pentru adulți ne adresăm cu „tu”.
 import type { Metadata } from "next";
-import { AntetPagina, Bloc, DeCompletat, ScrietiMi } from "@/components/pagina";
+import { AntetPagina, Bloc, DeCompletat, FotoAntet, ScrietiMi } from "@/components/pagina";
 import { DateStructurate } from "@/components/DateStructurate";
 import { serviciu } from "@/lib/schema";
 
@@ -43,6 +43,7 @@ export default function PentruAdulti() {
             unu, online sau față în față, în ritmul tău.
           </p>
         }
+        dreapta={<FotoAntet nume="adulti" />}
         cale="/cum-lucrez/adulti"
         numeFirimitura="Pentru adulți"
       />

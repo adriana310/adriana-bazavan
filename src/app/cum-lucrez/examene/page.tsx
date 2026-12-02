@@ -1,6 +1,6 @@
 // Texte de lucru. Regulile oficiale se verifică o dată pe an; nu promitem echivalări.
 import type { Metadata } from "next";
-import { AntetPagina, Bloc, DeCompletat, ScrietiMi } from "@/components/pagina";
+import { AntetPagina, Bloc, DeCompletat, FotoAntet, ScrietiMi } from "@/components/pagina";
 import { DateStructurate } from "@/components/DateStructurate";
 import { InsignaPictograma } from "@/components/Pictograma";
 import { serviciu } from "@/lib/schema";
@@ -37,6 +37,7 @@ export default function Examene() {
             de la care pornim, data examenului și pașii până acolo.
           </p>
         }
+        dreapta={<FotoAntet nume="examene" />}
         cale="/cum-lucrez/examene"
         numeFirimitura="Examene de limbă"
       />

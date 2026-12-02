@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { AntetPagina, Bloc, DeCompletat } from "@/components/pagina";
+import { AntetPagina, Bloc, DeCompletat, FotoAntet } from "@/components/pagina";
 import { CardResursa } from "@/components/CardResursa";
 import { povesti } from "@/lib/biblioteca";
 
@@ -18,6 +18,7 @@ export default function PovestiAudio() {
         supratitlu="Bibliotecă · Povești audio"
         titlu="Povești în engleză, cu vocea mea"
         intro={<p>Povești scurte, de ascultat acasă sau la drum, cu textul alături pentru cine vrea să citească.</p>}
+        dreapta={<FotoAntet nume="povestiAudio" />}
         cale="/biblioteca/povesti-audio"
         numeFirimitura="Povești audio"
       />
